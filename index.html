@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event-Driven Portfolio (Parallax, Interactive Videos, Smart Sidebar)</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="dark">
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="themeToggle">🌙</button>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <button class="sidebar-close" id="sidebarClose">&times;</button>
+        <nav>
+            <a href="#hero" data-section="hero">Hero</a>
+            <a href="#about" data-section="about">About</a>
+            <a href="#projects" data-section="projects">Projects</a>
+            <a href="#video" data-section="video">Featured Video</a>
+            <a href="#skills" data-section="skills">Skills</a>
+            <a href="#contact" data-section="contact">Contact</a>
+        </nav>
+    </aside>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Current Section Indicator -->
+    <div class="current-section" id="currentSection">Section: Hero</div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg" id="heroBg"></div>
+        <div class="hero-content fade-in">
+            <h1>MJ Alarde</h1>
+            <p>Event-Driven Developer | Creative Coder | UI/UX Enthusiast</p>
+        </div>
+        <div class="hero-scroll">↓</div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate developer specializing in event-driven programming and interactive web experiences. My work focuses on creating responsive, engaging interfaces that respond intelligently to user interactions.</p>
+                    <p>With expertise in modern JavaScript, CSS animations, and UX design principles, I build websites that not only look great but feel intuitive and alive.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">3+</div>
+                        <div class="stat-label">Years Exp</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Dedication</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Creativity</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-preview">HOVER ME</div>
+                    <div class="project-image">🎨</div>
+                    <div class="project-content">
+                        <h3>Creative Dashboard</h3>
+                        <p>Interactive analytics dashboard with real-time data visualization and smooth animations.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-preview">HOVER ME</div>
+                    <div class="project-image">🚀</div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Modern shopping experience with dynamic cart, filters, and seamless checkout flow.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-preview">HOVER ME</div>
+                    <div class="project-image">🎮</div>
+                    <div class="project-content">
+                        <h3>Interactive Game</h3>
+                        <p>Browser-based game featuring keyboard controls, collision detection, and scoring system.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-preview">HOVER ME</div>
+                    <div class="project-image">📱</div>
+                    <div class="project-content">
+                        <h3>Mobile App UI</h3>
+                        <p>Responsive mobile-first design with touch gestures and smooth transitions.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-preview">HOVER ME</div>
+                    <div class="project-image">🎬</div>
+                    <div class="project-content">
+                        <h3>Video Portfolio</h3>
+                        <p>Cinematic portfolio site with parallax scrolling and video backgrounds.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-preview">HOVER ME</div>
+                    <div class="project-image">🌐</div>
+                    <div class="project-content">
+                        <h3>Social Platform</h3>
+                        <p>Real-time messaging app with notifications, user profiles, and content feeds.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Video Section -->
+    <section class="video-section" id="video">
+        <div class="container">
+            <h2>Featured Video</h2>
+            <div class="video-wrapper">
+                <div class="video-container">
+                    <video id="featuredVideo" loop muted>
+                        <source src="videos/13522186-uhd_3840_2160_25fps.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-controls">
+                    <button class="video-btn" id="playPauseBtn">▶</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-icon">⚡</div>
+                    <div class="skill-name">JavaScript</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🎨</div>
+                    <div class="skill-name">CSS3</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">⚛️</div>
+                    <div class="skill-name">React</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🔥</div>
+                    <div class="skill-name">Node.js</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">📱</div>
+                    <div class="skill-name">Responsive</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🎯</div>
+                    <div class="skill-name">UI/UX</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Get In Touch</h2>
+                <p>Let's collaborate on your next project! I'm always open to discussing new opportunities and creative ideas.</p>
+                <div class="contact-links">
+                    <a href="mailto:your.email@example.com" class="contact-link">
+                        <span class="contact-icon">📧</span>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://github.com/yourusername" class="contact-link" target="_blank">
+                        <span class="contact-icon">💻</span>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/yourusername" class="contact-link" target="_blank">
+                        <span class="contact-icon">💼</span>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
